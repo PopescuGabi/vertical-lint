@@ -1,0 +1,9 @@
+[
+  { "text": " This", "startMs": 0, "endMs": 300, "timestampMs": 150, "confidence": 0.98 },
+  { "text": " caption", "startMs": 300, "endMs": 800, "timestampMs": 550, "confidence": 0.99 },
+  { "text": " reads", "startMs": 800, "endMs": 1300, "timestampMs": 1050, "confidence": 0.97 },
+  { "text": " well.", "startMs": 1300, "endMs": 1900, "timestampMs": 1600, "confidence": 0.99 },
+  { "text": " Extraordinarily", "startMs": 3000, "endMs": 3200, "timestampMs": 3100, "confidence": 0.91 },
+  { "text": " complicated", "startMs": 3200, "endMs": 3400, "timestampMs": 3300, "confidence": 0.95 },
+  { "text": " vocabulary.", "startMs": 3400, "endMs": 3600, "timestampMs": 3500, "confidence": 0.96 }
+]
